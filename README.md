@@ -5,7 +5,7 @@ Este repositório reúne exercícios práticos e anotações de estudo focados e
 ## Objetivo
 Praticar o cálculo de distribuições de probabilidade e explorar diferentes formas de representar dados graficamente, desde curvas matemáticas simples até análises exploratórias com datasets reais[cite: 18, 19].
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 * **Python 3**[cite: 19]
 * **Pandas & NumPy:** Manipulação de dados e operações matemáticas[cite: 18, 19].
 * **SciPy (`scipy.stats`):** Cálculos estatísticos e distribuições de probabilidade[cite: 18, 19].
