@@ -1,4 +1,4 @@
-# 📊 Estudos de Estatística e Visualização de Dados com Python
+# Estudos de Estatística e Visualização de Dados com Python
 
 Este repositório reúne exercícios práticos e anotações de estudo focados em probabilidade, estatística descritiva e visualização de dados utilizando bibliotecas fundamentais do ecossistema Python.
 
